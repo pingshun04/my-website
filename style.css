@@ -38,7 +38,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .hero-caption{position:absolute;bottom:25px;left:6.5%;right:6.5%;display:flex;justify-content:space-between;color:#f5f6f2;font-size:11px;letter-spacing:1.6px;text-shadow:0 1px 5px rgba(0,0,0,.35)}
 .hero-accent{position:absolute;right:9%;bottom:3%;font:800 clamp(130px,24vw,310px)/.8 var(--font-body);color:rgba(30,40,33,.06);letter-spacing:-.1em;pointer-events:none}
 .section-wrap{width:min(1120px,87%);margin:auto}
-.intro{position:relative;min-height:360px;padding:100px 0 145px;display:grid;grid-template-columns:1fr 2.2fr;gap:35px;align-items:start}
+.intro{position:relative;isolation:isolate;min-height:360px;padding:100px 0 145px;display:grid;grid-template-columns:1fr 2.2fr;gap:35px;align-items:start;background:#fbfaf6 url("assets/hero-yl-kulai.jpg") right center/cover no-repeat}
+.intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fbfaf6 0%,rgba(251,250,246,.97) 38%,rgba(251,250,246,.78) 100%)}
 .section-label{display:flex;align-items:center;gap:11px}
 .section-label span{color:var(--green)}
 .intro-content{grid-column:1/-1;display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:end}
@@ -48,7 +49,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .intro-stamp{position:absolute;right:2%;bottom:42px;width:86px;height:86px;border:1px solid #d5dad3;border-radius:50%;display:grid;place-content:center;gap:4px;text-align:center;transform:rotate(-12deg);color:var(--green)}
 .intro-stamp>span{font:800 28px var(--font-body);line-height:.9}
 .intro-stamp small{font-size:10px;letter-spacing:1px;line-height:1.5}
-.lorry-section{padding:96px 0 100px;background:#e8efe7}
+.lorry-section{position:relative;isolation:isolate;overflow:hidden;padding:96px 0 100px;background:radial-gradient(ellipse at 90% 8%,rgba(255,255,255,.62),transparent 36%),linear-gradient(135deg,#e6efe7,#edf2e8 55%,#e3ece8)}
+.lorry-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,transparent 0 66px,rgba(67,128,87,.045) 67px 68px)}
+.lorry-section>.section-wrap{position:relative}
 .lorry-heading{align-items:end}
 .lorry-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .lorry-card{background:#f8f9f6;min-width:0;transition:transform .2s,box-shadow .2s}
@@ -65,7 +68,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .lorry-info>a span{color:var(--green);font-size:15px}
 .lorry-note{margin-top:22px;color:#788078;font-size:12px}
 .lorry-note a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.contact-section{padding:94px 0 105px;background:#f7f1e8}
+.contact-section{position:relative;isolation:isolate;overflow:hidden;padding:94px 0 105px;background:#e8eee8 url("assets/hero-yl-kulai.jpg") center 48%/cover no-repeat}
+.contact-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,rgba(250,247,239,.87),rgba(250,247,239,.75) 52%,rgba(250,247,239,.86))}
 .section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}
 .section-heading h2{margin-top:16px}
 .section-heading>p{text-align:right}
@@ -83,7 +87,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .email-value{font-size:clamp(14px,1.45vw,16px)!important}
 .card-link{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-top:auto;padding-top:20px;color:#899189;font-size:12px}
 .card-link b{color:var(--green);font-weight:600}
-.visit-section{padding:100px 0;background:#e9eee8;color:var(--ink)}
+.visit-section{position:relative;isolation:isolate;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 8% 95%,rgba(255,255,255,.7),transparent 42%),linear-gradient(120deg,#e3eee6,#edf1e8 62%,#dfeae3);color:var(--ink)}
+.visit-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 94px,rgba(67,128,87,.045) 95px 96px)}
+.visit-section>.section-wrap{position:relative}
 .visit-inner{display:grid;grid-template-columns:1fr .9fr;gap:12%;align-items:center}
 .visit-copy h2{font:500 clamp(46px,5.6vw,74px)/1.1 var(--font-display);letter-spacing:-.025em;margin:22px 0}
 .visit-copy h2 em{color:var(--green)}
@@ -100,7 +106,9 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .visit-card-bottom>span{grid-row:2;color:#788078;font-size:12px}
 .visit-card-bottom>a{grid-column:2;grid-row:1/3;align-self:center;color:#556057;font-size:11px;letter-spacing:1px}
 .visit-card-bottom>a b{color:var(--green);margin-left:5px}
-.social-section{padding:73px 0}
+.social-section{position:relative;isolation:isolate;overflow:hidden;padding:73px 0;background:linear-gradient(110deg,#edf3e9 0%,#f8f5ed 57%,#f2e9dc 100%)}
+.social-section:before{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-260px;z-index:-1;border:1px solid rgba(67,128,87,.12);border-radius:50%;box-shadow:0 0 0 34px rgba(67,128,87,.035),0 0 0 70px rgba(67,128,87,.025)}
+.social-inner{position:relative}
 .social-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
 .social-inner h2{font-size:clamp(29px,3vw,40px);margin-top:12px}
 .social-links{display:flex;gap:9px;flex-wrap:wrap}
@@ -144,7 +152,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
   .button{min-height:44px;padding:0 12px;gap:13px;font-size:12px}
   .hero-caption{left:7%;right:7%;font-size:11px;letter-spacing:1px}
   .section-wrap{width:86%}
-  .intro{min-height:0;padding:72px 0}
+  .intro{min-height:0;padding:72px 0;background-position:62% center}
+  .intro:before{background:linear-gradient(90deg,rgba(251,250,246,.97),rgba(251,250,246,.88))}
   .intro-content{grid-template-columns:1fr;gap:19px}
   .intro-content>p{max-width:420px}
   .intro-stamp{display:none}
