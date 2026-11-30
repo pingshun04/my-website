@@ -38,8 +38,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .hero-caption{position:absolute;bottom:25px;left:6.5%;right:6.5%;display:flex;justify-content:space-between;color:#f5f6f2;font-size:11px;letter-spacing:1.6px;text-shadow:0 1px 5px rgba(0,0,0,.35)}
 .hero-accent{position:absolute;right:9%;bottom:3%;font:800 clamp(130px,24vw,310px)/.8 var(--font-body);color:rgba(30,40,33,.06);letter-spacing:-.1em;pointer-events:none}
 .section-wrap{width:min(1120px,87%);margin:auto}
-.intro{position:relative;isolation:isolate;min-height:360px;padding:100px 0 145px;display:grid;grid-template-columns:1fr 2.2fr;gap:35px;align-items:start;background:#fbfaf6 url("assets/hero-yl-kulai.jpg") right center/cover no-repeat}
-.intro:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fbfaf6 0%,rgba(251,250,246,.97) 38%,rgba(251,250,246,.78) 100%)}
+.intro{position:relative;min-height:360px;width:100%;margin:0;padding:100px max(6.5vw,calc((100% - 1120px)/2)) 145px;display:grid;grid-template-columns:1fr 2.2fr;gap:35px;align-items:start;background:linear-gradient(90deg,#fbfaf6 0%,rgba(251,250,246,.97) 38%,rgba(251,250,246,.78) 100%),url("assets/hero-yl-kulai.jpg") right center/cover no-repeat}
 .section-label{display:flex;align-items:center;gap:11px}
 .section-label span{color:var(--green)}
 .intro-content{grid-column:1/-1;display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:end}
@@ -124,7 +123,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 @media(max-width:800px){
   .main-nav{gap:22px}.site-header{gap:25px}
   .hero-content{margin-left:8%}
-  .intro{grid-template-columns:1fr;gap:24px;padding:80px 0}
+  .intro{grid-template-columns:1fr;gap:24px;padding:80px 6.5vw}
   .intro-content{gap:25px}
   .intro-stamp{position:relative;right:auto;bottom:auto;justify-self:end;margin:-8px 0 0}
   .lorry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -152,8 +151,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
   .button{min-height:44px;padding:0 12px;gap:13px;font-size:12px}
   .hero-caption{left:7%;right:7%;font-size:11px;letter-spacing:1px}
   .section-wrap{width:86%}
-  .intro{min-height:0;padding:72px 0;background-position:62% center}
-  .intro:before{background:linear-gradient(90deg,rgba(251,250,246,.97),rgba(251,250,246,.88))}
+  .intro{min-height:0;width:100%;margin:0;padding:72px 7%;background-position:center,62% center}
   .intro-content{grid-template-columns:1fr;gap:19px}
   .intro-content>p{max-width:420px}
   .intro-stamp{display:none}
