@@ -1,11 +1,202 @@
 <!DOCTYPE html>
-<html lang="zh">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact YL Kulai Motor Sdn Bhd in Saleng, Senai, Johor. Call, WhatsApp, email or get directions to us.">
+  <meta name="theme-color" content="#1e2821">
+  <title>YL Kulai Motor Sdn Bhd | Senai, Johor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello Cloudflare!</h1>
+  <div class="topbar">
+    <span>YL KULAI MOTOR SDN BHD</span>
+    <span class="topbar-location">SALENG · SENAI · JOHOR</span>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="YL Kulai Motor home">
+      <img src="assets/yl-kulai-motor-logo.jpeg" alt="YL Kulai Motor logo">
+      <span class="brand-name">YL KULAI MOTOR<span>SDN BHD</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#lorries">Lorries</a>
+      <a href="#contact">Contact</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/60122323700" target="_blank" rel="noopener noreferrer">WhatsApp us <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> YOUR LOCAL MOTOR COMPANY IN JOHOR</p>
+        <h1>Move forward<br>with <em>YL Kulai Motor.</em></h1>
+        <p class="hero-copy">Get in touch with our team in Saleng, Senai. Call, WhatsApp or visit us — we’re here to help with your enquiry.</p>
+        <div class="hero-actions">
+          <a class="button button-green" href="https://wa.me/60122323700" target="_blank" rel="noopener noreferrer">Chat on WhatsApp <span>↗</span></a>
+          <a class="button button-outline" href="#lorries">Browse lorries <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-caption"><span>YL KULAI MOTOR SDN BHD</span><span>KULAI · JOHOR</span></div>
+      <div class="hero-accent" aria-hidden="true">YL</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <p class="section-label"><span>01</span> ABOUT US</p>
+      <div class="intro-content">
+        <h2>Meet us in<br><span>Saleng, Senai.</span></h2>
+        <p>YL Kulai Motor Sdn Bhd is a lorry dealer based in Saleng, Senai, Johor. Explore our lorry selection and contact us to check current availability, specifications and prices. Photos in the menu are for reference; actual stock may differ.</p>
+      </div>
+      <div class="intro-stamp" aria-label="YL Kulai Motor, Johor">
+        <span>YL</span><small>KULAI MOTOR<br>JOHOR</small>
+      </div>
+    </section>
+
+    <section class="lorry-section" id="lorries">
+      <div class="section-wrap">
+        <div class="section-heading lorry-heading">
+          <div>
+            <p class="section-label"><span>02</span> LORRY MENU</p>
+            <h2>Explore our <span>lorries.</span></h2>
+          </div>
+          <p>Looking for a lorry? Browse the photos and ask us about current availability, prices and details.</p>
+        </div>
+        <div class="lorry-grid">
+          <article class="lorry-card">
+            <div class="lorry-photo">
+              <img src="assets/lorry-scania.jpg" alt="White Scania lorry travelling along a highway" loading="lazy" decoding="async">
+              <span class="lorry-tag">LORRY</span>
+            </div>
+            <div class="lorry-info">
+              <h3>Heavy goods lorries</h3>
+              <p>Ask us about current stock and specifications.</p>
+              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
+            </div>
+          </article>
+          <article class="lorry-card">
+            <div class="lorry-photo">
+              <img src="assets/lorry-road.jpg" alt="Cargo lorry travelling on a highway" loading="lazy" decoding="async">
+              <span class="lorry-tag">LORRY</span>
+            </div>
+            <div class="lorry-info">
+              <h3>Cargo lorries</h3>
+              <p>Contact us for the latest lorry options and prices.</p>
+              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
+            </div>
+          </article>
+          <article class="lorry-card">
+            <div class="lorry-photo">
+              <img src="assets/lorry-freight.jpg" alt="Freight lorries parked in a lorry depot" loading="lazy" decoding="async">
+              <span class="lorry-tag">LORRY</span>
+            </div>
+            <div class="lorry-info">
+              <h3>Find your next lorry</h3>
+              <p>Tell us what you’re looking for and enquire with our team.</p>
+              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
+            </div>
+          </article>
+        </div>
+        <p class="lorry-note">The images are for reference only. — actual stock may differ. Contact us for current listings and prices.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <p class="section-label"><span>03</span> CONTACT</p>
+            <h2>Let’s talk.</h2>
+          </div>
+          <p>Choose the easiest way to reach our team.</p>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-card whatsapp-card" href="https://wa.me/60122323700" target="_blank" rel="noopener noreferrer">
+            <span class="card-icon" aria-hidden="true">↗</span>
+            <span class="card-label">WHATSAPP</span>
+            <strong>+60 12-232 3700</strong>
+            <span class="card-link">Start a conversation <b>↗</b></span>
+          </a>
+          <div class="contact-card">
+            <span class="card-icon" aria-hidden="true">☎</span>
+            <span class="card-label">CALL US</span>
+            <span class="phone-links"><a href="tel:+6075998800">07-599 8800</a><a href="tel:+6075998811">07-599 8811</a></span>
+            <span class="card-link">Call either number <b>↗</b></span>
+          </div>
+          <a class="contact-card" href="mailto:yl.kulaimotor@hotmail.com">
+            <span class="card-icon" aria-hidden="true">@</span>
+            <span class="card-label">EMAIL</span>
+            <strong class="email-value">yl.kulaimotor@hotmail.com</strong>
+            <span class="card-link">Send us an email <b>↗</b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="section-wrap visit-inner">
+        <div class="visit-copy">
+          <p class="section-label"><span>04</span> FIND US</p>
+          <h2>Come by<br><em>and say hello.</em></h2>
+          <p class="address">MLO 3781, Jalan Air Hitam,<br>Batu 16 1/2, Saleng,<br>81400 Senai, Johor.</p>
+          <div class="map-links">
+            <a class="button button-green" href="https://ul.waze.com/ul?place=ChIJZfDjIKxx2jERESsU9SPzBhM&amp;ll=1.62514530%2C103.64077760&amp;navigate=yes&amp;utm_campaign=live_map&amp;utm_source=waze_website&amp;utm_medium=lm_share_location" target="_blank" rel="noopener noreferrer">Open in Waze <span>↗</span></a>
+            <a class="button button-dark-outline" href="https://maps.app.goo.gl/m8fopALLoGjoHDBXA" target="_blank" rel="noopener noreferrer">Google Maps <span>↗</span></a>
+          </div>
+        </div>
+        <div class="visit-card">
+          <img class="visit-photo" src="assets/location.jpg" alt="YL Kulai Motor sign at the premises in Saleng, Senai" loading="lazy" decoding="async">
+          <div class="visit-card-top"><span class="map-pin" aria-hidden="true">+</span><span>YL KULAI MOTOR</span></div>
+          <div class="visit-card-bottom">
+            <strong>Saleng, Senai</strong>
+            <span>Johor, Malaysia</span>
+            <a href="https://maps.app.goo.gl/m8fopALLoGjoHDBXA" target="_blank" rel="noopener noreferrer">VIEW ON MAP <b>↗</b></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="social-section" aria-labelledby="socialTitle">
+      <div class="section-wrap social-inner">
+        <div>
+          <p class="section-label"><span>05</span> FOLLOW ALONG</p>
+          <h2 id="socialTitle">Find us on social.</h2>
+        </div>
+        <div class="social-links">
+          <a href="https://www.tiktok.com/@ylkulaimotorsb?_r=1&amp;_t=ZS-9BRlqrKi15C" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.05 1.81 4.09 1.18 1.08 2.85 1.57 4.44 1.75v4.21c-1.42-.05-2.84-.35-4.17-.93-.58-.24-1.11-.55-1.65-.86-.01 2.92.01 5.84-.02 8.75-.08 1.33-.52 2.6-1.27 3.68-1.21 1.88-3.32 3.12-5.56 3.16-1.37.08-2.73-.29-3.9-1.02-1.94-1.2-3.23-3.35-3.26-5.64-.03-1.29.2-2.58.83-3.72 1.03-1.88 3.08-3.25 5.26-3.51 1.31-.15 2.62-.05 3.88.35.01 1.56-.04 3.12-.04 4.68-.85-.28-1.8-.45-2.68-.19-.64.21-1.22.65-1.56 1.23-.29.48-.35 1.08-.3 1.63.14 1.1 1.19 2.04 2.31 1.99.71-.01 1.41-.42 1.8-1 .26-.4.32-.89.32-1.35.01-5.75-.02-11.49-.02-17.24z"/></svg>
+            <span class="social-name">TikTok</span><span class="social-arrow">↗</span>
+          </a>
+          <a href="https://www.facebook.com/share/1Cp5HjmfF6/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.017 1.791-4.686 4.533-4.686 1.312 0 2.686.235 2.686.235V7.92h-1.513c-1.491 0-1.956.93-1.956 1.885v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+            <span class="social-name">Facebook</span><span class="social-arrow">↗</span>
+          </a>
+          <a href="https://www.instagram.com/ylkulaimotorsb?srtk=MWhtdjMyZTV4NmdlMg==" target="_blank" rel="noopener noreferrer">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.8 2h8.4C20.5 2 22 3.5 22 7.8v8.4c0 4.3-1.5 5.8-5.8 5.8H7.8C3.5 22 2 20.5 2 16.2V7.8C2 3.5 3.5 2 7.8 2zm0-2C2.5 0 0 2.5 0 7.8v8.4C0 21.5 2.5 24 7.8 24h8.4c5.3 0 7.8-2.5 7.8-7.8V7.8C24 2.5 21.5 0 16.2 0H7.8zm10.9 5.7a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM12 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></svg>
+            <span class="social-name">Instagram</span><span class="social-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#home">
+      <img src="assets/yl-kulai-motor-logo.jpeg" alt="">
+      <span>YL KULAI MOTOR<small>SDN BHD</small></span>
+    </a>
+    <p>MLO 3781, Jalan Air Hitam, Batu 16 1/2,<br>Saleng, 81400 Senai, Johor.</p>
+    <span class="copyright">© <span id="year"></span> YL KULAI MOTOR SDN BHD</span>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
