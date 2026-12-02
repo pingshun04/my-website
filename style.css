@@ -1,5 +1,5 @@
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#252c26;--muted:#777f79;--paper:#fbfaf6;--line:#e6e2d9;--green:#438057;--red:#ed1c24;--dark:#1e2821;--font-body:"Manrope",sans-serif;--font-display:"Playfair Display",Georgia,serif;--text-xs:12px;--text-sm:14px;--text-base:16px;--text-lg:18px;--text-xl:20px;--text-2xl:22px}
+:root{--ink:#252c26;--muted:#777f79;--paper:#fbfaf6;--line:#e6e2d9;--green:#438057;--red:#ed1c24;--dark:#1e2821;--font-body:"Manrope",sans-serif;--font-display:"Playfair Display",Georgia,serif;--text-xs:14px;--text-sm:16px;--text-base:18px;--text-lg:20px;--text-xl:22px;--text-2xl:24px}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font:400 var(--text-base)/1.6 var(--font-body);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -113,7 +113,7 @@ html.photo-viewer-open{overflow:hidden}
 .featured-lorry-ribbon span:last-child{font-size:var(--text-xs);letter-spacing:1px;text-transform:uppercase}
 .featured-lorry-details{padding:21px 24px 23px}
 .featured-lorry-type{color:var(--green);font-size:var(--text-xs);font-weight:800;letter-spacing:1.4px}
-.featured-lorry-details h4{margin-top:7px;font:700 clamp(20px,2vw,26px)/1.3 var(--font-body);letter-spacing:-.025em}
+.featured-lorry-details h4{margin-top:7px;font:700 clamp(22px,2vw,28px)/1.3 var(--font-body);letter-spacing:-.025em}
 .lorry-facts{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
 .lorry-facts span{padding:5px 8px;background:#edf2ed;color:#59665b;font-size:var(--text-xs);font-weight:600}
 .lorry-model{margin-top:11px;color:#778077;font-size:var(--text-sm)}
@@ -141,11 +141,11 @@ html.photo-viewer-open{overflow:hidden}
 .card-icon{width:33px;height:33px;border:1px solid #cbd3ca;border-radius:50%;display:grid;place-items:center;font-size:16px;color:var(--green);margin-bottom:20px}
 .whatsapp-card .card-icon{border-color:#536057}
 .card-label{font-size:var(--text-xs);letter-spacing:1.4px;color:#8a938b;font-weight:700;margin-bottom:8px}
-.contact-card strong{font:700 clamp(18px,1.8vw,22px) var(--font-body);overflow-wrap:anywhere}
+.contact-card strong{font:700 clamp(20px,1.8vw,24px) var(--font-body);overflow-wrap:anywhere}
 .phone-links{display:flex;flex-direction:column;gap:4px;font:700 var(--text-lg) var(--font-body)}
 .phone-links a:hover{color:var(--green)}
 .whatsapp-card strong{color:#fff}
-.email-value{font-size:clamp(16px,1.45vw,18px)!important}
+.email-value{font-size:clamp(18px,1.45vw,21px)!important}
 .card-link{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-top:auto;padding-top:20px;color:#899189;font-size:var(--text-sm)}
 .card-link b{color:var(--green);font-weight:600}
 .visit-section{position:relative;isolation:isolate;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 8% 95%,rgba(255,255,255,.7),transparent 42%),linear-gradient(120deg,#e3eee6,#edf1e8 62%,#dfeae3);color:var(--ink)}
@@ -171,7 +171,7 @@ html.photo-viewer-open{overflow:hidden}
 .social-section:before{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-260px;z-index:-1;border:1px solid rgba(67,128,87,.12);border-radius:50%;box-shadow:0 0 0 34px rgba(67,128,87,.035),0 0 0 70px rgba(67,128,87,.025)}
 .social-inner{position:relative}
 .social-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
-.social-inner h2{font-size:clamp(30px,3vw,42px);margin-top:12px}
+.social-inner h2{font-size:clamp(34px,3vw,44px);margin-top:12px}
 .social-links{display:flex;gap:9px;flex-wrap:wrap}
 .social-links a{display:flex;align-items:center;gap:9px;padding:13px 15px;border:1px solid var(--line);font-size:var(--text-sm);font-weight:600;transition:color .2s,border-color .2s}
 .social-links a:hover{border-color:var(--green)}
@@ -211,8 +211,8 @@ html.photo-viewer-open{overflow:hidden}
   .hero{min-height:590px;height:78vh;max-height:700px}
   .hero-backdrop{background-image:linear-gradient(90deg,rgba(251,250,246,.92),rgba(251,250,246,.78) 58%,rgba(251,250,246,.48)),linear-gradient(0deg,rgba(18,30,20,.3),transparent 34%),url("assets/hero-yl-kulai.jpg");background-size:cover,cover,auto 145%;background-position:center,center,43% 50%}
   .hero-content{width:86%;margin:0 auto;padding:70px 0}
-  .hero h1{font-size:clamp(44px,10.8vw,62px);letter-spacing:-.03em}
-  .hero-copy{font-size:var(--text-sm);max-width:340px}
+  .hero h1{font-size:clamp(46px,10.8vw,64px);letter-spacing:-.03em}
+  .hero-copy{font-size:var(--text-base);max-width:340px}
   .hero-actions{gap:9px}
   .button{min-height:44px;padding:0 12px;gap:13px;font-size:var(--text-sm)}
   .hero-caption{left:7%;right:7%;font-size:var(--text-xs);letter-spacing:1px}
@@ -248,7 +248,7 @@ html.photo-viewer-open{overflow:hidden}
   .email-value{font-size:var(--text-lg)!important}
   .visit-section{padding:78px 0}
   .visit-inner{grid-template-columns:1fr;gap:38px}
-  .visit-copy h2{font-size:54px}
+  .visit-copy h2{font-size:56px}
   .visit-card{height:290px}
   .social-section{padding:60px 0}
   .social-inner{align-items:flex-start;flex-direction:column}
