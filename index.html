@@ -31,7 +31,7 @@
       <a href="#contact">Contact</a>
       <a href="#visit">Find us</a>
     </nav>
-    <a class="header-cta" href="https://wa.me/60122323700" target="_blank" rel="noopener noreferrer">WhatsApp us <span>↗</span></a>
+    <a class="header-cta" href="https://wa.me/60122323700" target="_blank" rel="noopener noreferrer"><img class="whatsapp-icon" src="assets/whatsapp.svg" alt="">WhatsApp us <span>↗</span></a>
   </header>
 
   <main>
@@ -54,7 +54,7 @@
       <p class="section-label"><span>01</span> ABOUT US</p>
       <div class="intro-content">
         <h2>Meet us in<br><span>Saleng, Senai.</span></h2>
-        <p>YL Kulai Motor Sdn Bhd is a lorry dealer based in Saleng, Senai, Johor. Explore our lorry selection and contact us to check current availability, specifications and prices. Photos in the menu are for reference; actual stock may differ.</p>
+        <p>YL Kulai Motor Sdn Bhd is a lorry dealer based in Saleng, Senai, Johor. Browse our featured lorry listings and contact us to check current availability, specifications and prices. Photos in the category menu are for reference; actual stock may differ.</p>
       </div>
       <div class="intro-stamp" aria-label="YL Kulai Motor, Johor">
         <span>YL</span><small>KULAI MOTOR<br>JOHOR</small>
@@ -65,47 +65,226 @@
       <div class="section-wrap">
         <div class="section-heading lorry-heading">
           <div>
-            <p class="section-label"><span>02</span> LORRY MENU</p>
-            <h2>Explore our <span>lorries.</span></h2>
+            <p class="section-label"><span>02</span> LORRY BRANDS</p>
+            <h2>Choose a <span>brand.</span></h2>
           </div>
-          <p>Looking for a lorry? Browse the photos and ask us about current availability, prices and details.</p>
+          <p>Select a brand to view its listings or ask us about current availability.</p>
         </div>
-        <div class="lorry-grid">
-          <article class="lorry-card">
-            <div class="lorry-photo">
-              <img src="assets/lorry-double-cab.jpg" alt="Blue Toyota double-cab cargo lorry at YL Kulai Motor" loading="lazy" decoding="async">
-              <span class="lorry-tag">LORRY</span>
-            </div>
-            <div class="lorry-info">
-              <h3>Double-cab cargo lorries</h3>
-              <p>Ask us about current stock and specifications.</p>
-              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
-            </div>
-          </article>
-          <article class="lorry-card">
-            <div class="lorry-photo">
-              <img src="assets/lorry-curtain-side.jpg" alt="Green Isuzu curtain-side lorry at YL Kulai Motor" loading="lazy" decoding="async">
-              <span class="lorry-tag">LORRY</span>
-            </div>
-            <div class="lorry-info">
-              <h3>Curtain-side lorries</h3>
-              <p>Contact us for the latest lorry options and prices.</p>
-              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
-            </div>
-          </article>
-          <article class="lorry-card">
-            <div class="lorry-photo">
-              <img src="assets/lorry-isuzu-chassis.jpg" alt="Isuzu chassis-cab lorry at YL Kulai Motor" loading="lazy" decoding="async">
-              <span class="lorry-tag">LORRY</span>
-            </div>
-            <div class="lorry-info">
-              <h3>Isuzu chassis lorries</h3>
-              <p>Ask us about current chassis-cab stock and specifications.</p>
-              <a href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20your%20lorry%20stock.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about availability <span>↗</span></a>
-            </div>
-          </article>
+        <div class="lorry-brand-grid" id="lorryBrands" aria-label="Lorry brands">
+          <button class="lorry-brand-card" type="button" data-brand-target="hino" aria-controls="brand-hino" aria-expanded="false">
+            <span class="lorry-brand-image"><img src="assets/hino-700-01.jpeg" alt="" decoding="async"></span>
+            <span class="lorry-brand-info"><strong>Hino</strong><small>1 featured listing</small><span>View brand <b>↗</b></span></span>
+          </button>
+          <button class="lorry-brand-card" type="button" data-brand-target="isuzu" aria-controls="brand-isuzu" aria-expanded="false">
+            <span class="lorry-brand-image"><img src="assets/isuzu-npr75-01.jpeg" alt="" loading="lazy" decoding="async"></span>
+            <span class="lorry-brand-info"><strong>Isuzu</strong><small>2 featured listings</small><span>View brand <b>↗</b></span></span>
+          </button>
+          <button class="lorry-brand-card" type="button" data-brand-target="mitsubishi" aria-controls="brand-mitsubishi" aria-expanded="false">
+            <span class="lorry-brand-image lorry-brand-mark" aria-hidden="true">M</span>
+            <span class="lorry-brand-info"><strong>Mitsubishi</strong><small>Ask about availability</small><span>View brand <b>↗</b></span></span>
+          </button>
+          <button class="lorry-brand-card" type="button" data-brand-target="toyota" aria-controls="brand-toyota" aria-expanded="false">
+            <span class="lorry-brand-image"><img src="assets/lorry-double-cab.jpg" alt="" loading="lazy" decoding="async"></span>
+            <span class="lorry-brand-info"><strong>Toyota</strong><small>Ask about availability</small><span>View brand <b>↗</b></span></span>
+          </button>
         </div>
-        <p class="lorry-note">The images are for reference only. — actual stock may differ. Contact us for current listings and prices.</p>
+
+        <section class="lorry-brand-panel" id="brand-hino" aria-labelledby="brand-hino-title" hidden>
+          <div class="lorry-brand-panel-heading">
+            <button class="lorry-brand-back" type="button" data-brand-back="hino">← All brands</button>
+            <h3 id="brand-hino-title" tabindex="-1">Hino lorries</h3>
+          </div>
+          <article class="featured-lorry">
+            <div class="featured-lorry-gallery">
+              <button class="lorry-gallery-open" type="button" data-gallery-target="hino" data-gallery-title="Hino 700" aria-label="Open all 8 Hino 700 photos">
+                <img src="assets/hino-700-01.jpeg" alt="Red Hino 700 E13C prime mover with a red curtain-side trailer" decoding="async">
+                <span class="gallery-count"><span aria-hidden="true">▣</span> View 8 photos</span>
+              </button>
+              <ol class="lorry-gallery-data" data-gallery-photos="hino" hidden>
+                <li data-src="assets/hino-700-01.jpeg" data-alt="Red Hino 700 E13C prime mover with a red curtain-side trailer"></li>
+                <li data-src="assets/hino-700-02.jpeg" data-alt="Front view of the red Hino 700"></li>
+                <li data-src="assets/hino-700-03.jpeg" data-alt="Side view of the Hino prime mover and curtain-side trailer"></li>
+                <li data-src="assets/hino-700-04.jpeg" data-alt="Rear view of the curtain-side trailer"></li>
+                <li data-src="assets/hino-700-05.jpeg" data-alt="Rear three-quarter view of the trailer"></li>
+                <li data-src="assets/hino-700-06.jpeg" data-alt="Close view of the trailer curtain and wheels"></li>
+                <li data-src="assets/hino-700-07.jpeg" data-alt="Close view of the trailer body"></li>
+                <li data-src="assets/hino-700-08.jpeg" data-alt="Close view of the trailer tyres"></li>
+              </ol>
+            </div>
+            <div class="featured-lorry-content">
+              <div class="featured-lorry-ribbon">
+                <span>★ Featured</span>
+                <span>Unregistered</span>
+              </div>
+              <div class="featured-lorry-details">
+                <p class="featured-lorry-type">HINO 700 SERIES · PRIME MOVER</p>
+                <h4>Hino 700 E13C Prime Mover with 2-Axle Curtain-Side Trailer</h4>
+                <div class="lorry-facts" aria-label="Vehicle highlights">
+                  <span>Manual</span>
+                  <span>12.9L · 6-cylinder</span>
+                  <span>Euro 4</span>
+                  <span>Trade-in welcome</span>
+                </div>
+                <p class="lorry-model">Model SH1E · Rear leaf spring · 12,913 cc</p>
+
+                <div class="lorry-prices" aria-label="Prices">
+                  <div class="lorry-price">
+                    <span>Prime mover</span>
+                    <strong>RM 90,000</strong>
+                    <small>New tyres available for +RM 6,000</small>
+                  </div>
+                  <div class="lorry-price">
+                    <span>Trailer · sold as-is</span>
+                    <strong>RM 70,000</strong>
+                    <small>41 ft × 8.5 ft × 9.5 ft · 2 axles</small>
+                  </div>
+                  <div class="lorry-price">
+                    <span>Trailer · refurbished</span>
+                    <strong>RM 90,000</strong>
+                    <small>New paint, curtain, 8 tyres and brake pump</small>
+                  </div>
+                </div>
+
+                <details class="lorry-inclusions">
+                  <summary>What’s included with the prime mover</summary>
+                  <p>New radiator, clutch pumps, water pipes, water pump, belts, engine oil, gearbox oil, trailer fifth wheel and trailer air hose; air-conditioning and wiring.</p>
+                </details>
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%20Hino%20700%20E13C%20prime%20mover%20and%20curtain-side%20trailer.%20Could%20you%20confirm%20availability%20and%20price%20options%3F" target="_blank" rel="noopener noreferrer">
+                  <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="lorry-brand-panel" id="brand-isuzu" aria-labelledby="brand-isuzu-title" hidden>
+          <div class="lorry-brand-panel-heading">
+            <button class="lorry-brand-back" type="button" data-brand-back="isuzu">← All brands</button>
+            <h3 id="brand-isuzu-title" tabindex="-1">Isuzu lorries</h3>
+          </div>
+          <article class="featured-lorry">
+            <div class="featured-lorry-gallery">
+              <button class="lorry-gallery-open" type="button" data-gallery-target="isuzu-npr75" data-gallery-title="Isuzu NPR75 Pro" aria-label="Open all 10 Isuzu NPR75 Pro photos">
+                <img src="assets/isuzu-npr75-01.jpeg" alt="White Isuzu NPR75 Pro double cab with wooden cargo body" decoding="async">
+                <span class="gallery-count"><span aria-hidden="true">▣</span> View 10 photos</span>
+              </button>
+              <ol class="lorry-gallery-data" data-gallery-photos="isuzu-npr75" hidden>
+                <li data-src="assets/isuzu-npr75-01.jpeg" data-alt="Front three-quarter view of the white Isuzu NPR75 Pro double cab with wooden cargo body"></li>
+                <li data-src="assets/isuzu-npr75-02.jpeg" data-alt="Front view of the Isuzu NPR75 Pro"></li>
+                <li data-src="assets/isuzu-npr75-03.jpeg" data-alt="Front-side view of the Isuzu NPR75 Pro and wooden cargo body"></li>
+                <li data-src="assets/isuzu-npr75-04.jpeg" data-alt="Rear-side view showing the Isuzu wooden cargo body"></li>
+                <li data-src="assets/isuzu-npr75-05.jpeg" data-alt="Rear view of the Isuzu NPR75 Pro cargo body"></li>
+                <li data-src="assets/isuzu-npr75-06.jpeg" data-alt="Opposite rear-side view of the Isuzu NPR75 Pro"></li>
+                <li data-src="assets/isuzu-npr75-07.jpeg" data-alt="Side profile of the Isuzu NPR75 Pro double cab"></li>
+                <li data-src="assets/isuzu-npr75-08.jpeg" data-alt="View from inside the wooden cargo body"></li>
+                <li data-src="assets/isuzu-npr75-09.jpeg" data-alt="Rear passenger seats in the Isuzu double cab"></li>
+                <li data-src="assets/isuzu-npr75-10.jpeg" data-alt="Driver's cabin and controls in the Isuzu NPR75 Pro"></li>
+              </ol>
+            </div>
+            <div class="featured-lorry-content">
+              <div class="featured-lorry-ribbon">
+                <span>★ Featured</span>
+                <span>Unregistered</span>
+              </div>
+              <div class="featured-lorry-details">
+                <p class="featured-lorry-type">ISUZU NPR75 PRO · DOUBLE CAB</p>
+                <h4>18 ft Isuzu NPR75 Pro Double Cab Wooden Cargo</h4>
+                <div class="lorry-facts" aria-label="Vehicle highlights">
+                  <span>Diesel</span>
+                  <span>4HK1 · 5.2L Turbo</span>
+                  <span>6 nuts</span>
+                  <span>5,000 kg / 7,500 kg application</span>
+                  <span>Grade A · Like new</span>
+                  <span>Tip-top condition</span>
+                  <span>Ready stock · Trade-in accepted</span>
+                </div>
+                <p class="lorry-model">Road tax · 6 months · Insurance · 1 year</p>
+                <div class="lorry-prices" aria-label="Price">
+                  <div class="lorry-price">
+                    <span>On-the-road price</span>
+                    <strong>RM 125,800</strong>
+                    <small>Trade-in accepted</small>
+                  </div>
+                </div>
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%2018%20ft%20Isuzu%20NPR75%20Pro%20Double%20Cab%20Wooden%20Cargo.%20Could%20you%20confirm%20availability%20and%20the%20RM%20125%2C800%20OTR%20price%3F" target="_blank" rel="noopener noreferrer">
+                  <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="featured-lorry">
+            <div class="featured-lorry-gallery">
+              <button class="lorry-gallery-open" type="button" data-gallery-target="isuzu-frr90" data-gallery-title="Isuzu FRR90" aria-label="Open all 10 Isuzu FRR90 photos">
+                <img src="assets/isuzu-frr90-01.jpeg" alt="White Isuzu FRR90 with green side curtain and steel cargo body" loading="lazy" decoding="async">
+                <span class="gallery-count"><span aria-hidden="true">▣</span> View 10 photos</span>
+              </button>
+              <ol class="lorry-gallery-data" data-gallery-photos="isuzu-frr90" hidden>
+                <li data-src="assets/isuzu-frr90-01.jpeg" data-alt="Front three-quarter view of the white Isuzu FRR90 with green side curtain"></li>
+                <li data-src="assets/isuzu-frr90-02.jpeg" data-alt="Front view of the Isuzu FRR90"></li>
+                <li data-src="assets/isuzu-frr90-03.jpeg" data-alt="Opposite front three-quarter view of the Isuzu FRR90"></li>
+                <li data-src="assets/isuzu-frr90-04.jpeg" data-alt="Side profile of the green-curtain Isuzu FRR90"></li>
+                <li data-src="assets/isuzu-frr90-05.jpeg" data-alt="Rear three-quarter view of the Isuzu FRR90"></li>
+                <li data-src="assets/isuzu-frr90-06.jpeg" data-alt="Rear view of the Isuzu FRR90 cargo body"></li>
+                <li data-src="assets/isuzu-frr90-07.jpeg" data-alt="Opposite rear three-quarter view of the Isuzu FRR90"></li>
+                <li data-src="assets/isuzu-frr90-08.jpeg" data-alt="Inside view of the Isuzu FRR90 cargo body and steel rails"></li>
+                <li data-src="assets/isuzu-frr90-09.jpeg" data-alt="Close view of a rear wheel and tyre"></li>
+                <li data-src="assets/isuzu-frr90-10.jpeg" data-alt="Interior view of the Isuzu FRR90 cabin"></li>
+              </ol>
+            </div>
+            <div class="featured-lorry-content">
+              <div class="featured-lorry-ribbon">
+                <span>★ Featured</span>
+                <span>Ready stock</span>
+              </div>
+              <div class="featured-lorry-details">
+                <p class="featured-lorry-type">ISUZU FRR90 · SIDE CURTAIN</p>
+                <h4>21.5 ft Isuzu FRR90 Side Curtain with Steel Pagar</h4>
+                <div class="lorry-facts" aria-label="Vehicle highlights">
+                  <span>Diesel · 4HK1 · 5.2L Turbo</span>
+                  <span>BDM 7,500 kg / 13,500 kg</span>
+                  <span>21.5 ft / 25 ft body options</span>
+                  <span>Imported · Rear leaf spring</span>
+                  <span>6 nuts · Big axles</span>
+                  <span>Low mileage · Grade A</span>
+                  <span>Ready stock · Trade-in accepted</span>
+                </div>
+                <p class="lorry-model">Small cabin · No sleeping bed</p>
+                <div class="lorry-prices" aria-label="Price">
+                  <div class="lorry-price">
+                    <span>Side curtain · 21.5 ft OTR</span>
+                    <strong>RM 148,800</strong>
+                    <small>Contact us for 25 ft option pricing</small>
+                  </div>
+                </div>
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%2021.5%20ft%20Isuzu%20FRR90%20Side%20Curtain%20with%20Steel%20Pagar.%20Could%20you%20confirm%20availability%2C%20the%20RM%20148%2C800%20OTR%20price%20and%20the%2025%20ft%20option%3F" target="_blank" rel="noopener noreferrer">
+                  <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <section class="lorry-brand-panel" id="brand-mitsubishi" aria-labelledby="brand-mitsubishi-title" hidden>
+          <div class="lorry-brand-panel-heading">
+            <button class="lorry-brand-back" type="button" data-brand-back="mitsubishi">← All brands</button>
+            <h3 id="brand-mitsubishi-title" tabindex="-1">Mitsubishi lorries</h3>
+          </div>
+          <div class="lorry-brand-empty">
+            <p>Contact us to check current Mitsubishi lorry availability, prices and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Mitsubishi%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Mitsubishi <span>↗</span></a>
+          </div>
+        </section>
+
+        <section class="lorry-brand-panel" id="brand-toyota" aria-labelledby="brand-toyota-title" hidden>
+          <div class="lorry-brand-panel-heading">
+            <button class="lorry-brand-back" type="button" data-brand-back="toyota">← All brands</button>
+            <h3 id="brand-toyota-title" tabindex="-1">Toyota lorries</h3>
+          </div>
+          <div class="lorry-brand-empty">
+            <p>Contact us to check current Toyota lorry availability, prices and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Toyota%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Toyota <span>↗</span></a>
+          </div>
+        </section>
       </div>
     </section>
 
@@ -187,6 +366,16 @@
       </div>
     </section>
   </main>
+
+  <dialog class="photo-viewer" id="photoViewer" aria-label="Lorry photo gallery">
+    <button class="photo-viewer-image" id="photoViewerImageButton" type="button" aria-label="Next photo">
+      <img id="photoViewerImage" alt="">
+    </button>
+    <button class="photo-viewer-arrow photo-viewer-prev" id="photoViewerPrevious" type="button" aria-label="Previous photo">‹</button>
+    <button class="photo-viewer-arrow photo-viewer-next" id="photoViewerNext" type="button" aria-label="Next photo">›</button>
+    <span class="photo-viewer-count" id="photoViewerCount" aria-live="polite"></span>
+    <button class="photo-viewer-close" id="photoViewerClose" type="button" aria-label="Close photo viewer">×</button>
+  </dialog>
 
   <footer class="footer">
     <a class="footer-brand" href="#home">
