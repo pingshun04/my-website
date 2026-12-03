@@ -7,7 +7,7 @@ button{font:inherit}
 a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:4px}
 .topbar{height:30px;padding:0 6.5%;display:flex;align-items:center;justify-content:space-between;background:var(--dark);color:#e4e9e3;font-size:var(--text-xs);font-weight:700;letter-spacing:1.6px}
 .topbar-location{color:#9ba59c;font-weight:500}
-.site-header{height:84px;padding:0 6.5%;display:flex;align-items:center;gap:40px;background:var(--paper);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(0,0,0,.07)}
+.site-header{height:84px;padding:0 3% 0 6.5%;display:flex;align-items:center;gap:40px;background:var(--paper);position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(0,0,0,.07)}
 .brand{display:flex;align-items:center;gap:12px}
 .brand img{width:63px;height:53px;object-fit:contain;background:#fff}
 .brand-name{font:800 var(--text-sm) var(--font-body);letter-spacing:1.4px;line-height:1.4}
@@ -20,8 +20,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .header-cta span{margin-left:3px;color:#8ee2a6}
 .whatsapp-icon{display:block;width:17px;height:17px;flex:none}
 .menu-toggle{display:none}
-.hero{min-height:610px;height:min(700px,76vw);position:relative;overflow:hidden;background:#e4e9e3;color:var(--ink);display:flex;align-items:center}
-.hero-backdrop{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(251,250,246,.94),rgba(251,250,246,.82) 34%,rgba(251,250,246,.42) 57%,rgba(251,250,246,.08) 79%,rgba(20,32,22,.12)),linear-gradient(0deg,rgba(18,30,20,.38),transparent 34%),url("assets/hero-yl-kulai.jpg");background-size:cover;background-position:center 48%;filter:saturate(1.08) brightness(1.02)}
+.hero{min-height:610px;height:min(700px,76vw);position:relative;overflow:hidden;background:#dce7ed;color:var(--ink);display:flex;align-items:center}
+.hero-backdrop{position:absolute;inset:0;background-image:linear-gradient(90deg,rgba(247,249,250,.95),rgba(247,249,250,.84) 34%,rgba(247,249,250,.46) 57%,rgba(247,249,250,.08) 79%,rgba(15,35,55,.16)),linear-gradient(0deg,rgba(11,28,44,.4),transparent 34%),url("assets/lorry-stock-background.jpeg");background-size:cover;background-position:center 48%;filter:saturate(1.08) brightness(1.02)}
 .hero-content{position:relative;z-index:1;width:min(950px,85%);margin-left:12.2%;padding:60px 0}
 .eyebrow,.section-label{font-size:var(--text-xs);letter-spacing:2px;font-weight:700;color:#7f8980}
 .eyebrow{display:flex;align-items:center;gap:12px;color:#58675d}
@@ -38,7 +38,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .hero-caption{position:absolute;bottom:25px;left:6.5%;right:6.5%;display:flex;justify-content:space-between;color:#f5f6f2;font-size:var(--text-xs);letter-spacing:1.6px;text-shadow:0 1px 5px rgba(0,0,0,.35)}
 .hero-accent{position:absolute;right:9%;bottom:3%;font:800 clamp(130px,24vw,310px)/.8 var(--font-body);color:rgba(30,40,33,.06);letter-spacing:-.1em;pointer-events:none}
 .section-wrap{width:min(1120px,87%);margin:auto}
-.about-section{padding:96px 0 100px;background:linear-gradient(90deg,#fbfaf6 0%,rgba(251,250,246,.96) 42%,rgba(251,250,246,.86) 100%),url("assets/hero-yl-kulai.jpg") right center/cover no-repeat}
+.about-section{padding:96px 0 100px;background:linear-gradient(90deg,#f7f9fa 0%,rgba(247,249,250,.96) 42%,rgba(247,249,250,.88) 100%),url("assets/lorry-stock-background.jpeg") right center/cover no-repeat}
 .about-inner{width:auto;margin:0 12.2%}
 .about-slider{position:relative;margin-top:24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .about-slider::-webkit-scrollbar{display:none}
@@ -79,22 +79,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offs
 .about-slide h2,.section-heading h2,.social-inner h2{font:500 clamp(40px,4.4vw,60px)/1.12 var(--font-display);letter-spacing:-.025em}
 .about-slide h2{font-size:clamp(42px,5vw,68px);line-height:1.08;letter-spacing:-.03em}
 .section-heading>p{font-size:var(--text-base);line-height:1.8;color:#737b74;max-width:380px}
-.lorry-section{position:relative;isolation:isolate;overflow:hidden;padding:96px 0 100px;background:radial-gradient(ellipse at 90% 8%,rgba(255,255,255,.62),transparent 36%),linear-gradient(135deg,#e6efe7,#edf2e8 55%,#e3ece8)}
-.lorry-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,transparent 0 66px,rgba(67,128,87,.045) 67px 68px)}
+.lorry-section{position:relative;isolation:isolate;overflow:hidden;padding:96px 0 100px;background:radial-gradient(ellipse at 90% 8%,rgba(255,255,255,.68),transparent 36%),linear-gradient(135deg,#e7eef3,#f0f4f6 55%,#e3ecf1)}
+.lorry-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(135deg,transparent 0 66px,rgba(62,103,132,.04) 67px 68px)}
 .lorry-section>.section-wrap{position:relative;width:auto;margin:0 12.2%}
 .lorry-heading{align-items:end}
 .lorry-brand-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .lorry-brand-grid[hidden],.lorry-brand-panel[hidden]{display:none}
 .lorry-brand-card{display:flex;min-width:0;flex-direction:column;padding:0;border:1px solid rgba(37,44,38,.1);background:#fbfcf9;color:var(--ink);text-align:left;cursor:pointer;transition:transform .2s,box-shadow .2s}
 .lorry-brand-card:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(20,35,22,.08)}
-.lorry-brand-image{height:210px;display:block;overflow:hidden;background:#dfe9e1}
-.lorry-brand-image img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s}
+.lorry-brand-image{height:210px;display:grid;place-items:center;overflow:hidden;box-sizing:border-box;padding:20px;background:#fff}
+.lorry-brand-image img{width:100%;height:100%;display:block;object-fit:contain;transition:transform .35s}
 .lorry-brand-card:hover .lorry-brand-image img{transform:scale(1.025)}
 .lorry-brand-mark{display:grid;place-items:center;color:var(--green);font:600 88px/.9 var(--font-display)}
-.lorry-brand-info{display:grid;gap:5px;padding:17px 18px 18px}
+.lorry-brand-info{display:flex;flex:1;flex-direction:column;gap:5px;padding:17px 18px 18px}
 .lorry-brand-info strong{font:700 var(--text-2xl) var(--font-body)}
 .lorry-brand-info small{color:#778077;font-size:var(--text-sm)}
-.lorry-brand-info>span{display:block;margin-top:8px;padding-top:11px;border-top:1px solid var(--line);font-size:var(--text-sm);font-weight:700}
+.lorry-brand-info>span{display:block;margin-top:auto;padding-top:11px;border-top:1px solid var(--line);font-size:var(--text-sm);font-weight:700}
 .lorry-brand-panel-heading{display:flex;align-items:center;gap:22px;margin-bottom:24px}
 .lorry-brand-panel-heading h3{font:500 clamp(30px,3vw,42px)/1.15 var(--font-display);letter-spacing:-.025em}
 .lorry-brand-back{padding:8px 11px;border:1px solid #aeb8ae;background:transparent;color:var(--ink);font-size:var(--text-sm);font-weight:700;cursor:pointer}
@@ -154,8 +154,8 @@ html.photo-viewer-open{overflow:hidden}
 .lorry-inclusions p{margin-top:7px;line-height:1.7}
 .featured-lorry-whatsapp{display:flex;min-height:45px;align-items:center;justify-content:center;gap:9px;margin-top:17px;background:#11b918;color:#fff;font-size:var(--text-sm);font-weight:800}
 .featured-lorry-whatsapp:hover{background:#0d9e14}
-.contact-section{position:relative;isolation:isolate;overflow:hidden;padding:94px 0 105px;background:#e8eee8 url("assets/hero-yl-kulai.jpg") center 48%/cover no-repeat}
-.contact-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,rgba(250,247,239,.87),rgba(250,247,239,.75) 52%,rgba(250,247,239,.86))}
+.contact-section{position:relative;isolation:isolate;overflow:hidden;padding:94px 0 105px;background:#e3eaf0 url("assets/lorry-stock-background.jpeg") center 48%/cover no-repeat}
+.contact-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(105deg,rgba(245,248,250,.91),rgba(245,248,250,.82) 52%,rgba(245,248,250,.9))}
 .contact-section>.section-wrap,.visit-section>.section-wrap,.social-section>.section-wrap{width:auto;margin:0 12.2%}
 .section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:38px}
 .section-heading h2{margin-top:16px}
@@ -173,8 +173,8 @@ html.photo-viewer-open{overflow:hidden}
 .whatsapp-card strong{color:#fff}
 .email-value{font-size:clamp(18px,1.45vw,21px)!important}
 .card-link{display:block;width:100%;margin-top:auto;padding-top:20px;color:#899189;font-size:var(--text-sm)}
-.visit-section{position:relative;isolation:isolate;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 8% 95%,rgba(255,255,255,.7),transparent 42%),linear-gradient(120deg,#e3eee6,#edf1e8 62%,#dfeae3);color:var(--ink)}
-.visit-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 94px,rgba(67,128,87,.045) 95px 96px)}
+.visit-section{position:relative;isolation:isolate;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 8% 95%,rgba(255,255,255,.74),transparent 42%),linear-gradient(120deg,#e7eff3,#f0f4f6 62%,#e1ebf0);color:var(--ink)}
+.visit-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 94px,rgba(62,103,132,.04) 95px 96px)}
 .visit-section>.section-wrap{position:relative}
 .visit-inner{display:grid;grid-template-columns:1fr .9fr;gap:12%;align-items:center}
 .visit-copy h2{font:500 clamp(46px,5.6vw,74px)/1.1 var(--font-display);letter-spacing:-.025em;margin:22px 0}
@@ -192,7 +192,7 @@ html.photo-viewer-open{overflow:hidden}
 .visit-card-bottom>span{grid-row:2;color:#788078;font-size:var(--text-xs)}
 .visit-card-bottom>a{grid-column:2;grid-row:1/3;align-self:center;color:#556057;font-size:var(--text-xs);letter-spacing:1px}
 .visit-card-bottom>a b{color:var(--green);margin-left:5px}
-.social-section{position:relative;isolation:isolate;overflow:hidden;padding:73px 0;background:linear-gradient(110deg,#edf3e9 0%,#f8f5ed 57%,#f2e9dc 100%)}
+.social-section{position:relative;isolation:isolate;overflow:hidden;padding:73px 0;background:linear-gradient(110deg,#edf3f7 0%,#f8fafb 57%,#eaf0f4 100%)}
 .social-section:before{content:"";position:absolute;width:420px;height:420px;right:-140px;top:-260px;z-index:-1;border:1px solid rgba(67,128,87,.12);border-radius:50%;box-shadow:0 0 0 34px rgba(67,128,87,.035),0 0 0 70px rgba(67,128,87,.025)}
 .social-inner{position:relative}
 .social-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}
@@ -234,7 +234,7 @@ html.photo-viewer-open{overflow:hidden}
   .header-cta .whatsapp-icon{width:15px;height:15px}
   .header-cta span{margin-left:2px}
   .hero{min-height:590px;height:78vh;max-height:700px}
-  .hero-backdrop{background-image:linear-gradient(90deg,rgba(251,250,246,.92),rgba(251,250,246,.78) 58%,rgba(251,250,246,.48)),linear-gradient(0deg,rgba(18,30,20,.3),transparent 34%),url("assets/hero-yl-kulai.jpg");background-size:cover,cover,auto 145%;background-position:center,center,43% 50%}
+  .hero-backdrop{background-image:linear-gradient(90deg,rgba(247,249,250,.94),rgba(247,249,250,.82) 58%,rgba(247,249,250,.48)),linear-gradient(0deg,rgba(11,28,44,.32),transparent 34%),url("assets/lorry-stock-background.jpeg");background-size:cover,cover,auto 145%;background-position:center,center,43% 50%}
   .hero-content{width:86%;margin:0 auto;padding:70px 0}
   .hero h1{font-size:clamp(46px,10.8vw,64px);letter-spacing:-.03em}
   .hero-copy{font-size:var(--text-base);max-width:340px}
