@@ -32,6 +32,56 @@ document.querySelectorAll("[data-brand-back]").forEach(button => button.addEvent
   brandButton.focus();
 }));
 
+const aboutSlider = document.getElementById("aboutSlider");
+const aboutDots = Array.from(document.querySelectorAll(".about-dot"));
+const aboutSlides = aboutDots.map(dot => document.getElementById(dot.getAttribute("aria-controls")));
+const aboutPageButtons = Array.from(document.querySelectorAll(".about-slide-click"));
+
+function setActiveAboutPage(index) {
+  aboutDots.forEach((dot, tabIndex) => {
+    const isActive = tabIndex === index;
+    dot.classList.toggle("is-active", isActive);
+    dot.setAttribute("aria-selected", String(isActive));
+    dot.tabIndex = isActive ? 0 : -1;
+    aboutSlides[tabIndex].setAttribute("aria-hidden", String(!isActive));
+    aboutPageButtons[tabIndex].tabIndex = isActive ? 0 : -1;
+  });
+}
+
+function showAboutPage(index) {
+  aboutSlides[index].scrollIntoView({
+    block: "nearest",
+    inline: "start",
+    behavior: "smooth"
+  });
+}
+
+aboutDots.forEach((dot, index) => {
+  dot.addEventListener("click", () => showAboutPage(index));
+
+  dot.addEventListener("keydown", event => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") {
+      return;
+    }
+
+    event.preventDefault();
+    const nextIndex = (index + (event.key === "ArrowRight" ? 1 : -1) + aboutDots.length) % aboutDots.length;
+    aboutDots[nextIndex].focus();
+    showAboutPage(nextIndex);
+  });
+});
+
+aboutPageButtons.forEach((button, index) => {
+  button.addEventListener("click", () => {
+    showAboutPage((index + 1) % aboutSlides.length);
+  });
+});
+
+aboutSlider.addEventListener("scroll", () => {
+  const activeIndex = Math.round(aboutSlider.scrollLeft / aboutSlider.clientWidth);
+  setActiveAboutPage(Math.min(activeIndex, aboutDots.length - 1));
+});
+
 const photoViewer = document.getElementById("photoViewer");
 const photoViewerImage = document.getElementById("photoViewerImage");
 const photoViewerImageButton = document.getElementById("photoViewerImageButton");
@@ -68,14 +118,6 @@ photoViewerOpeners.forEach(button => button.addEventListener("click", () => {
   document.documentElement.classList.add("photo-viewer-open");
   photoViewer.showModal();
 }));
-
-document.getElementById("photoViewerPrevious").addEventListener("click", () => {
-  showPhoto(currentPhotoIndex - 1);
-});
-
-document.getElementById("photoViewerNext").addEventListener("click", () => {
-  showPhoto(currentPhotoIndex + 1);
-});
 
 photoViewerImageButton.addEventListener("click", () => {
   showPhoto(currentPhotoIndex + 1);
