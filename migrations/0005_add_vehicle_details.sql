@@ -1,0 +1,2 @@
+ALTER TABLE vehicles
+ADD COLUMN details_json TEXT NOT NULL DEFAULT '[]';

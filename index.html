@@ -27,6 +27,7 @@
     </button>
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#about">About</a>
+      <a href="history.html">Truck Delivered</a>
       <a href="#lorries">Lorries</a>
       <a href="#contact">Contact</a>
       <a href="#visit">Find us</a>
@@ -119,6 +120,7 @@
           </div>
           <p>Select a brand to view its listings or ask us about current availability.</p>
         </div>
+        <p class="vehicle-load-status" id="vehicleLoadStatus" role="status" hidden></p>
         <div class="lorry-brand-grid" id="lorryBrands" aria-label="Lorry brands">
           <button class="lorry-brand-card" type="button" data-brand-target="hino" aria-controls="brand-hino" aria-expanded="false">
             <span class="lorry-brand-image"><img src="assets/brand-logos/hino.jpeg" alt="" decoding="async"></span>
@@ -196,29 +198,11 @@
                 </div>
                 <p class="lorry-model">Model SH1E · Rear leaf spring · 12,913 cc</p>
 
-                <div class="lorry-prices" aria-label="Prices">
-                  <div class="lorry-price">
-                    <span>Prime mover</span>
-                    <strong>RM 90,000</strong>
-                    <small>New tyres available for +RM 6,000</small>
-                  </div>
-                  <div class="lorry-price">
-                    <span>Trailer · sold as-is</span>
-                    <strong>RM 70,000</strong>
-                    <small>41 ft × 8.5 ft × 9.5 ft · 2 axles</small>
-                  </div>
-                  <div class="lorry-price">
-                    <span>Trailer · refurbished</span>
-                    <strong>RM 90,000</strong>
-                    <small>New paint, curtain, 8 tyres and brake pump</small>
-                  </div>
-                </div>
-
                 <details class="lorry-inclusions">
                   <summary>What’s included with the prime mover</summary>
                   <p>New radiator, clutch pumps, water pipes, water pump, belts, engine oil, gearbox oil, trailer fifth wheel and trailer air hose; air-conditioning and wiring.</p>
                 </details>
-                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%20Hino%20700%20E13C%20prime%20mover%20and%20curtain-side%20trailer.%20Could%20you%20confirm%20availability%20and%20price%20options%3F" target="_blank" rel="noopener noreferrer">
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%20Hino%20700%20E13C%20prime%20mover%20and%20curtain-side%20trailer.%20Could%20you%20confirm%20availability%20and%20share%20more%20details%3F" target="_blank" rel="noopener noreferrer">
                   <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
                 </a>
               </div>
@@ -268,14 +252,7 @@
                   <span>Ready stock · Trade-in accepted</span>
                 </div>
                 <p class="lorry-model">Road tax · 6 months · Insurance · 1 year</p>
-                <div class="lorry-prices" aria-label="Price">
-                  <div class="lorry-price">
-                    <span>On-the-road price</span>
-                    <strong>RM 125,800</strong>
-                    <small>Trade-in accepted</small>
-                  </div>
-                </div>
-                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%2018%20ft%20Isuzu%20NPR75%20Pro%20Double%20Cab%20Wooden%20Cargo.%20Could%20you%20confirm%20availability%20and%20the%20RM%20125%2C800%20OTR%20price%3F" target="_blank" rel="noopener noreferrer">
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%20unregistered%2018%20ft%20Isuzu%20NPR75%20Pro%20Double%20Cab%20Wooden%20Cargo.%20Could%20you%20confirm%20availability%20and%20share%20more%20details%3F" target="_blank" rel="noopener noreferrer">
                   <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
                 </a>
               </div>
@@ -318,14 +295,7 @@
                   <span>Ready stock · Trade-in accepted</span>
                 </div>
                 <p class="lorry-model">Small cabin · No sleeping bed</p>
-                <div class="lorry-prices" aria-label="Price">
-                  <div class="lorry-price">
-                    <span>Side curtain · 21.5 ft OTR</span>
-                    <strong>RM 148,800</strong>
-                    <small>Contact us for 25 ft option pricing</small>
-                  </div>
-                </div>
-                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%2021.5%20ft%20Isuzu%20FRR90%20Side%20Curtain%20with%20Steel%20Pagar.%20Could%20you%20confirm%20availability%2C%20the%20RM%20148%2C800%20OTR%20price%20and%20the%2025%20ft%20option%3F" target="_blank" rel="noopener noreferrer">
+                <a class="featured-lorry-whatsapp" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20interested%20in%20the%2021.5%20ft%20Isuzu%20FRR90%20Side%20Curtain%20with%20Steel%20Pagar.%20Could%20you%20confirm%20availability%20and%20share%20more%20details%3F" target="_blank" rel="noopener noreferrer">
                   <img class="whatsapp-icon" src="assets/whatsapp.svg" alt=""> Enquire on WhatsApp
                 </a>
               </div>
@@ -339,8 +309,8 @@
             <h3 id="brand-mitsubishi-title" tabindex="-1">Mitsubishi lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current Mitsubishi lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Mitsubishi%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Mitsubishi</a>
+            <p>Contact us to check current Mitsubishi lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Mitsubishi%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Mitsubishi</a>
           </div>
         </section>
 
@@ -350,8 +320,8 @@
             <h3 id="brand-toyota-title" tabindex="-1">Toyota lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current Toyota lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Toyota%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Toyota</a>
+            <p>Contact us to check current Toyota lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Toyota%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Toyota</a>
           </div>
         </section>
 
@@ -361,8 +331,8 @@
             <h3 id="brand-daihatsu-title" tabindex="-1">Daihatsu lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current Daihatsu lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Daihatsu%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Daihatsu</a>
+            <p>Contact us to check current Daihatsu lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Daihatsu%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Daihatsu</a>
           </div>
         </section>
 
@@ -372,8 +342,8 @@
             <h3 id="brand-hicom-title" tabindex="-1">HICOM lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current HICOM lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20HICOM%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about HICOM</a>
+            <p>Contact us to check current HICOM lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20HICOM%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about HICOM</a>
           </div>
         </section>
 
@@ -383,8 +353,8 @@
             <h3 id="brand-scania-title" tabindex="-1">Scania lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current Scania lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Scania%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Scania</a>
+            <p>Contact us to check current Scania lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Scania%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Scania</a>
           </div>
         </section>
 
@@ -394,8 +364,8 @@
             <h3 id="brand-nissan-title" tabindex="-1">Nissan lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check current Nissan lorry availability, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Nissan%20lorry.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Nissan</a>
+            <p>Contact us to check current Nissan lorry availability and details.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20Nissan%20lorry.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about Nissan</a>
           </div>
         </section>
 
@@ -405,8 +375,8 @@
             <h3 id="brand-other-title" tabindex="-1">Other brand lorries</h3>
           </div>
           <div class="lorry-brand-empty">
-            <p>Contact us to check availability for other lorry brands, prices and details.</p>
-            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20lorry%20from%20another%20brand.%20Could%20you%20share%20current%20availability%2C%20prices%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about other brands</a>
+            <p>Contact us to check availability and details for other lorry brands.</p>
+            <a class="button button-green" href="https://wa.me/60122323700?text=Hi%2C%20I%27m%20looking%20for%20a%20lorry%20from%20another%20brand.%20Could%20you%20share%20current%20availability%20and%20details%3F" target="_blank" rel="noopener noreferrer">Ask about other brands</a>
           </div>
         </section>
       </div>

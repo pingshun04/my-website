@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e2821">
+  <title>Admin | YL Kulai Motor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css">
+  <script src="/admin.js" defer></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <section class="login-panel" id="loginView" aria-labelledby="loginTitle" hidden>
+      <a class="admin-brand" href="/">YL KULAI MOTOR <span>ADMIN</span></a>
+      <p class="eyebrow">SECURE ADMIN AREA</p>
+      <h1 id="loginTitle">Sign in</h1>
+      <p class="muted">Use your administrator account to manage vehicle listings and history.</p>
+      <form id="loginForm">
+        <label>Username
+          <input name="username" autocomplete="username" required minlength="3" maxlength="32">
+        </label>
+        <label>Password
+          <input name="password" type="password" autocomplete="current-password" required>
+        </label>
+        <p class="form-message" id="loginMessage" role="alert"></p>
+        <button class="button button-primary" type="submit">Sign in</button>
+      </form>
+      <a class="back-link" href="/">← Back to website</a>
+    </section>
+
+    <section class="dashboard" id="dashboardView" hidden>
+      <header class="admin-header">
+        <a class="admin-brand" href="/">YL KULAI MOTOR <span>ADMIN</span></a>
+        <div class="admin-user">
+          <a class="button button-secondary" id="adminAccountsLink" href="/admin/accounts" hidden>Manage admins</a>
+          <span id="adminUsername"></span>
+          <button class="button button-quiet" id="logoutButton" type="button">Sign out</button>
+        </div>
+      </header>
+
+      <div class="dashboard-content">
+        <div class="page-heading">
+          <div>
+            <p class="eyebrow">INVENTORY OVERVIEW</p>
+            <h1>Dashboard</h1>
+          </div>
+          <button class="button button-primary" id="addVehicleButton" type="button">+ Add vehicle</button>
+        </div>
+
+        <p class="notice" id="dashboardMessage" role="status" hidden></p>
+
+        <div class="stat-grid" aria-label="Vehicle totals">
+          <article class="stat-card"><span>Total listings</span><strong id="totalCount">0</strong></article>
+          <article class="stat-card"><span>Available</span><strong id="availableCount">0</strong></article>
+          <article class="stat-card"><span>Sold</span><strong id="soldCount">0</strong></article>
+          <article class="stat-card"><span>Drafts</span><strong id="draftCount">0</strong></article>
+        </div>
+
+        <section class="inventory-panel" aria-labelledby="inventoryTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">MANAGE INVENTORY</p>
+              <h2 id="inventoryTitle">Vehicles</h2>
+            </div>
+            <button class="button button-secondary" id="refreshButton" type="button">Refresh</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Vehicle</th><th>Brand</th><th>Status</th><th>Photos</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="vehicleRows"></tbody>
+            </table>
+          </div>
+          <p class="empty-state" id="emptyState" hidden>No vehicles yet. Add your first listing.</p>
+        </section>
+
+        <section class="inventory-panel history-admin-panel" aria-labelledby="historyAdminTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">MANAGE MILESTONES</p>
+              <h2 id="historyAdminTitle">History</h2>
+            </div>
+            <button class="button button-primary" id="addHistoryButton" type="button">+ Add history</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Customer</th><th>Vehicle</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="historyRows"></tbody>
+            </table>
+          </div>
+          <p class="empty-state" id="historyEmptyState" hidden>No history items yet. Add your first milestone.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="editor-dialog" id="vehicleDialog" aria-labelledby="editorTitle">
+    <form class="vehicle-form" id="vehicleForm">
+      <header class="editor-header">
+        <div>
+          <p class="eyebrow">VEHICLE LISTING</p>
+          <h2 id="editorTitle">Add vehicle</h2>
+        </div>
+        <button class="icon-button" id="closeDialogButton" type="button" aria-label="Close editor">×</button>
+      </header>
+      <input type="hidden" name="id">
+      <div class="form-grid">
+        <label>Brand
+          <input name="brand" required maxlength="80" placeholder="e.g. Hino">
+        </label>
+        <label>Vehicle type / category
+          <input name="vehicle_type" maxlength="120" placeholder="e.g. PRIME MOVER">
+        </label>
+        <label class="full-width">Listing title
+          <input name="title" required maxlength="240" placeholder="Vehicle title shown on the website">
+        </label>
+        <label class="full-width">Description
+          <textarea name="description" rows="4" maxlength="5000"></textarea>
+        </label>
+        <label class="full-width">Model details
+          <input name="specs" maxlength="240" placeholder="Model, mileage, dimensions, etc.">
+        </label>
+        <label class="full-width">Highlights <span class="field-help">One item per line</span>
+          <textarea name="features" rows="4" placeholder="Manual&#10;Trade-in welcome"></textarea>
+        </label>
+        <label class="full-width">Details <span class="field-help">One item per line; shown as detail cards</span>
+          <textarea name="details" rows="4" placeholder="Model details&#10;Condition&#10;Included equipment"></textarea>
+        </label>
+        <label>Status
+          <select name="status">
+            <option value="available">Available</option>
+            <option value="sold">Sold</option>
+            <option value="draft">Draft — hidden from website</option>
+            <option value="archived">Archived — hidden from website</option>
+          </select>
+        </label>
+        <label>Display order
+          <input name="sort_order" type="number" value="0">
+        </label>
+        <label class="checkbox-label full-width">
+          <input name="featured" type="checkbox">
+          Feature this listing
+        </label>
+        <fieldset class="photo-field full-width">
+          <legend>Photos</legend>
+          <div class="photo-list" id="photoList"></div>
+          <label class="upload-control">Add photos
+            <input id="photoInput" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          </label>
+          <span class="field-help">JPEG, PNG or WebP, up to 8 MB each; maximum 30 photos per vehicle.</span>
+        </fieldset>
+      </div>
+      <p class="form-message" id="editorMessage" role="alert"></p>
+      <footer class="editor-actions">
+        <button class="button button-secondary" id="cancelEditButton" type="button">Cancel</button>
+        <button class="button button-primary" id="saveVehicleButton" type="submit">Save vehicle</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <dialog class="editor-dialog history-editor-dialog" id="historyDialog" aria-labelledby="historyEditorTitle">
+    <form class="vehicle-form" id="historyForm">
+      <header class="editor-header">
+        <div>
+          <p class="eyebrow">HISTORY MILESTONE</p>
+          <h2 id="historyEditorTitle">Add history</h2>
+        </div>
+        <button class="icon-button" id="closeHistoryDialogButton" type="button" aria-label="Close history editor">×</button>
+      </header>
+      <input type="hidden" name="id">
+      <div class="form-grid">
+        <label>Customer / company
+          <input name="customer" required maxlength="160" placeholder="e.g. Trip Guard Sdn Bhd">
+        </label>
+        <label>Vehicle
+          <input name="vehicle" required maxlength="160" placeholder="e.g. Isuzu FRR90">
+        </label>
+        <label>Truck condition
+          <input name="truck_condition" maxlength="120" placeholder="e.g. Used">
+        </label>
+        <label>Truck capacity
+          <input name="truck_capacity" maxlength="120" placeholder="e.g. 1 Ton">
+        </label>
+        <label>Body length
+          <input name="body_length" maxlength="120" placeholder="e.g. 21.5 Feet">
+        </label>
+        <label>Body type
+          <input name="body_type" maxlength="240" placeholder="e.g. Steel Cargo &amp; Steel Pagar">
+        </label>
+        <fieldset class="photo-field full-width">
+          <legend>History photos</legend>
+          <div class="photo-list" id="historyPhotoList"></div>
+          <label class="upload-control">Add photos
+            <input id="historyPhotoInput" type="file" accept="image/jpeg,image/png,image/webp" multiple>
+          </label>
+          <span class="field-help">Upload up to 12 at a time. JPEG, PNG or WebP, up to 8 MB each; maximum 30 photos per history item.</span>
+        </fieldset>
+      </div>
+      <p class="form-message" id="historyEditorMessage" role="alert"></p>
+      <footer class="editor-actions">
+        <button class="button button-secondary" id="cancelHistoryEditButton" type="button">Cancel</button>
+        <button class="button button-primary" id="saveHistoryButton" type="submit">Save history</button>
+      </footer>
+    </form>
+  </dialog>
+</body>
+</html>

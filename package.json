@@ -1,0 +1,19 @@
+{
+  "name": "yl-kulai-motor-site",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply my-website --local",
+    "db:migrate:remote": "wrangler d1 migrations apply my-website --remote",
+    "check": "node --check worker/index.js && node --check worker/cloudinary.js && node --check script.js && node --check admin.js && node --check admin-accounts.js && node --check history.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  }
+}

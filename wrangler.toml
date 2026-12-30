@@ -1,0 +1,18 @@
+name = "my-website"
+main = "worker/index.js"
+compatibility_date = "2026-12-23"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = true
+html_handling = "none"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "my-website"
+database_id = "46a62eba-66ce-44b9-840d-fd8e651ebe37"
+migrations_dir = "migrations"
+
+[observability]
+enabled = true

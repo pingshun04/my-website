@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.wrangler/
+node_modules/
+.dev.vars*
+worker/
+migrations/
+scripts/
+tests/
+wrangler.toml
+.assetsignore
+package.json
+package-lock.json
+DEPLOYMENT.md

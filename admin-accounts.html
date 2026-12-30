@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e2821">
+  <title>Manage Admins | YL Kulai Motor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/admin.css">
+  <script src="/admin-accounts.js" defer></script>
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <a class="admin-brand" href="/">YL KULAI MOTOR <span>ADMIN</span></a>
+      <div class="admin-user">
+        <span id="adminUsername"></span>
+        <a class="button button-secondary" href="/admin">Dashboard</a>
+        <button class="button button-quiet" id="logoutButton" type="button">Sign out</button>
+      </div>
+    </header>
+
+    <div class="dashboard-content">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">SUPER ADMIN</p>
+          <h1>Manage admins</h1>
+        </div>
+      </div>
+      <p class="notice" id="accountMessage" role="status" hidden></p>
+
+      <section class="account-panel" aria-labelledby="accountsTitle">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">ACCOUNT ACCESS</p>
+            <h2 id="accountsTitle">Admin accounts</h2>
+          </div>
+          <button class="button button-secondary" id="refreshAccounts" type="button">Refresh</button>
+        </div>
+        <form class="account-create-form" id="createAdminForm">
+          <label>Username
+            <input name="username" required minlength="3" maxlength="32" pattern="[A-Za-z0-9._-]+" autocomplete="off">
+          </label>
+          <label>Temporary password
+            <input name="password" type="password" required minlength="12" maxlength="128" autocomplete="new-password">
+          </label>
+          <button class="button button-primary" type="submit">Create admin</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Username</th><th>Status</th><th>Created</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="adminRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
