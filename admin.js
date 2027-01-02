@@ -357,6 +357,8 @@ function openHistoryEditor(item = null) {
     historyForm.elements.vehicle.value = item.vehicle;
     historyForm.elements.truck_condition.value = item.truck_condition;
     historyForm.elements.truck_capacity.value = item.truck_capacity;
+    historyForm.elements.transmission.value = item.transmission || "";
+    historyForm.elements.engine_capacity.value = item.engine_capacity || "";
     historyForm.elements.body_length.value = item.body_length;
     historyForm.elements.body_type.value = item.body_type;
     currentHistoryPhotos = item.photos;
@@ -482,6 +484,8 @@ historyForm.addEventListener("submit", async event => {
     vehicle: form.get("vehicle"),
     truck_condition: form.get("truck_condition"),
     truck_capacity: form.get("truck_capacity"),
+    transmission: form.get("transmission"),
+    engine_capacity: form.get("engine_capacity"),
     body_length: form.get("body_length"),
     body_type: form.get("body_type")
   };

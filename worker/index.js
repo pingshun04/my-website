@@ -147,11 +147,14 @@ function validateHistoryItem(input) {
     vehicle: 160,
     truck_condition: 120,
     truck_capacity: 120,
+    transmission: 120,
+    engine_capacity: 120,
     body_length: 120,
     body_type: 240
   };
   if (!input || typeof input !== "object" || Array.isArray(input)) return "Invalid history item.";
   for (const [field, maxLength] of Object.entries(fields)) {
+    if ((field === "transmission" || field === "engine_capacity") && input[field] === undefined) continue;
     if (typeof input[field] !== "string" || input[field].length > maxLength) {
       return `Invalid ${field.replace("_", " ")}.`;
     }
@@ -166,6 +169,8 @@ function normalizeHistoryItem(input) {
     vehicle: input.vehicle.trim(),
     truck_condition: input.truck_condition.trim(),
     truck_capacity: input.truck_capacity.trim(),
+    transmission: input.transmission?.trim() || "",
+    engine_capacity: input.engine_capacity?.trim() || "",
     body_length: input.body_length.trim(),
     body_type: input.body_type.trim()
   };
@@ -261,7 +266,8 @@ async function getHistoryPhotos(env, historyId) {
 
 async function getHistoryItems(env) {
   const { results } = await env.DB.prepare(
-    `SELECT id, customer, vehicle, truck_condition, truck_capacity, body_length, body_type
+    `SELECT id, customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity,
+            body_length, body_type
      FROM history_items
      ORDER BY created_at DESC, id`
   ).all();
@@ -444,10 +450,11 @@ async function saveHistoryItem(request, env, historyId) {
   if (historyId) {
     const result = await env.DB.prepare(
       `UPDATE history_items SET customer = ?, vehicle = ?, truck_condition = ?,
-       truck_capacity = ?, body_length = ?, body_type = ? WHERE id = ?`
+       truck_capacity = ?, transmission = ?, engine_capacity = ?, body_length = ?,
+       body_type = ? WHERE id = ?`
     ).bind(
       item.customer, item.vehicle, item.truck_condition, item.truck_capacity,
-      item.body_length, item.body_type, historyId
+      item.transmission, item.engine_capacity, item.body_length, item.body_type, historyId
     ).run();
     if (!result.meta.changes) return fail("History item not found.", 404);
     return json({ id: historyId });
@@ -456,11 +463,11 @@ async function saveHistoryItem(request, env, historyId) {
   const id = randomId();
   await env.DB.prepare(
     `INSERT INTO history_items
-     (id, customer, vehicle, truck_condition, truck_capacity, body_length, body_type)
-     VALUES (?, ?, ?, ?, ?, ?, ?)`
+     (id, customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity, body_length, body_type)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
   ).bind(
     id, item.customer, item.vehicle, item.truck_condition, item.truck_capacity,
-    item.body_length, item.body_type
+    item.transmission, item.engine_capacity, item.body_length, item.body_type
   ).run();
   return json({ id }, 201);
 }

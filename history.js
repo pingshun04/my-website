@@ -93,6 +93,8 @@ function createHistoryCard(item) {
   const list = document.createElement("dl");
   addHistoryField(list, "Truck Condition", item.truck_condition);
   addHistoryField(list, "Truck Capacity", item.truck_capacity);
+  addHistoryField(list, "Transmission", item.transmission);
+  addHistoryField(list, "Engine Capacity", item.engine_capacity);
   addHistoryField(list, "Body Length", item.body_length);
   addHistoryField(list, "Body Type", item.body_type);
   details.append(vehicle, list);

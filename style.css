@@ -176,13 +176,23 @@ html.photo-viewer-open{overflow:hidden}
 .visit-section{position:relative;isolation:isolate;overflow:hidden;padding:100px 0;background:radial-gradient(ellipse at 8% 95%,rgba(255,255,255,.74),transparent 42%),linear-gradient(120deg,#e7eff3,#f0f4f6 62%,#e1ebf0);color:var(--ink)}
 .visit-section:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 94px,rgba(62,103,132,.04) 95px 96px)}
 .visit-section>.section-wrap{position:relative}
-.visit-inner{display:grid;grid-template-columns:1fr .9fr;gap:12%;align-items:center}
-.visit-copy h2{font:500 clamp(46px,5.6vw,74px)/1.1 var(--font-display);letter-spacing:-.025em;margin:22px 0}
-.visit-copy h2 em{color:var(--green)}
+.visit-inner{display:grid;grid-template-columns:1fr .9fr;grid-template-areas:"heading ." "senai senai-photo" "kempas kempas-photo";column-gap:12%;row-gap:20px;align-items:stretch}
+.visit-heading{grid-area:heading}
+.visit-heading h2{font:500 clamp(46px,5.6vw,74px)/1.1 var(--font-display);letter-spacing:-.025em;margin:22px 0}
+.visit-heading h2 em{color:var(--green)}
+.visit-address{align-self:stretch}
+.visit-address-senai{grid-area:senai}
+.visit-address-kempas{grid-area:kempas;padding-top:19px;border-top:1px solid rgba(37,44,38,.16)}
+.visit-address h3{margin:0 0 5px;font:700 var(--text-base) var(--font-body)}
 .address{color:#626d64;font-size:var(--text-base);line-height:1.8}
+.visit-address .address{margin-bottom:0}
+.visit-address .map-links{gap:9px;margin-top:12px}
+.visit-address .map-links .button{min-height:42px}
 .button-dark-outline{color:var(--ink);border:1px solid #aeb8ae}
 .button-dark-outline:hover{border-color:var(--dark);background:var(--dark);color:white}
-.visit-card{height:350px;position:relative;overflow:hidden;background:#202a21;border:1px solid #384239}
+.visit-card{position:relative;min-height:290px;overflow:hidden;background:#202a21;border:1px solid #384239}
+.visit-card-senai{grid-area:senai-photo}
+.visit-card-kempas{grid-area:kempas-photo}
 .visit-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.88)}
 .visit-card:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,30,22,.58),transparent 42%,transparent 72%,rgba(20,30,22,.12));pointer-events:none}
 .visit-card-top{position:absolute;z-index:2;top:21px;left:22px;display:flex;align-items:center;gap:9px;font-size:var(--text-xs);letter-spacing:1.5px;color:#fff}
@@ -217,7 +227,7 @@ html.photo-viewer-open{overflow:hidden}
   .lorry-section>.section-wrap{margin:0 8%}
   .contact-section>.section-wrap,.visit-section>.section-wrap,.social-section>.section-wrap{margin:0 8%}
   .lorry-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .visit-inner{gap:7%}
+  .visit-inner{column-gap:7%}
 }
 @media(max-width:600px){
   html{scroll-padding-top:72px}
@@ -288,9 +298,9 @@ html.photo-viewer-open{overflow:hidden}
   .contact-card strong{font-size:var(--text-xl)}
   .email-value{font-size:var(--text-lg)!important}
   .visit-section{padding:78px 0}
-  .visit-inner{grid-template-columns:1fr;gap:38px}
-  .visit-copy h2{font-size:56px}
-  .visit-card{height:290px}
+  .visit-inner{grid-template-columns:1fr;grid-template-areas:"heading" "senai" "senai-photo" "kempas" "kempas-photo";row-gap:20px}
+  .visit-heading h2{font-size:56px}
+  .visit-card{min-height:290px}
   .social-section{padding:60px 0}
   .social-inner{align-items:flex-start;flex-direction:column}
   .social-links{width:100%}

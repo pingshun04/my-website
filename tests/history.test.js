@@ -43,15 +43,15 @@ function createDb(initialItems = []) {
         },
         async run() {
           if (sql.includes("INSERT INTO history_items")) {
-            const [id, customer, vehicle, truck_condition, truck_capacity, body_length, body_type] = values;
-            items.push({ id, customer, vehicle, truck_condition, truck_capacity, body_length, body_type });
+            const [id, customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity, body_length, body_type] = values;
+            items.push({ id, customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity, body_length, body_type });
             return { meta: { changes: 1 } };
           }
           if (sql.includes("UPDATE history_items SET")) {
-            const [customer, vehicle, truck_condition, truck_capacity, body_length, body_type, id] = values;
+            const [customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity, body_length, body_type, id] = values;
             const item = items.find(candidate => candidate.id === id);
             if (!item) return { meta: { changes: 0 } };
-            Object.assign(item, { customer, vehicle, truck_condition, truck_capacity, body_length, body_type });
+            Object.assign(item, { customer, vehicle, truck_condition, truck_capacity, transmission, engine_capacity, body_length, body_type });
             return { meta: { changes: 1 } };
           }
           if (sql.includes("DELETE FROM history_items")) {
@@ -111,6 +111,8 @@ test("History API lets an admin create, edit and delete public history items", a
     vehicle: "Isuzu FRR90",
     truck_condition: "Used",
     truck_capacity: "1 Ton",
+    transmission: "Manual",
+    engine_capacity: "5.2L",
     body_length: "21.5 Feet",
     body_type: "Steel Cargo & Steel Pagar"
   };
@@ -122,11 +124,13 @@ test("History API lets an admin create, edit and delete public history items", a
   assert.equal(createResponse.status, 201);
   const created = await createResponse.json();
   assert.equal(db.items[0].customer, item.customer);
+  assert.equal(db.items[0].transmission, item.transmission);
+  assert.equal(db.items[0].engine_capacity, item.engine_capacity);
 
   const updateResponse = await worker.fetch(
     makeRequest(`/api/admin/history/${created.id}`, {
       method: "PUT",
-      body: { ...item, customer: "Updated Customer" },
+      body: { ...item, customer: "Updated Customer", transmission: "Automatic", engine_capacity: "4.0L" },
       authenticated: true
     }),
     { DB: db }
@@ -135,7 +139,10 @@ test("History API lets an admin create, edit and delete public history items", a
 
   const publicResponse = await worker.fetch(makeRequest("/api/history"), { DB: db });
   assert.equal(publicResponse.status, 200);
-  assert.equal((await publicResponse.json())[0].customer, "Updated Customer");
+  const [publicItem] = await publicResponse.json();
+  assert.equal(publicItem.customer, "Updated Customer");
+  assert.equal(publicItem.transmission, "Automatic");
+  assert.equal(publicItem.engine_capacity, "4.0L");
 
   const deleteResponse = await worker.fetch(
     makeRequest(`/api/admin/history/${created.id}`, {
@@ -176,6 +183,8 @@ test("History photos upload to Cloudinary and appear in the public history respo
     vehicle: "Truck",
     truck_condition: "",
     truck_capacity: "",
+    transmission: "",
+    engine_capacity: "",
     body_length: "",
     body_type: ""
   }]);
